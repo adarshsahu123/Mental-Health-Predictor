@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MindGuard AI</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background"></div>
+
+    <div class="container">
+      <h1>🧠 MindGuard AI</h1>
+      <p class="subtitle">Smart Mental Health Prediction System</p>
+
+      <form id="predictForm">
+        <!-- Gender -->
+        <div class="input-group">
+          <label>Gender</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="gender" value="Male" checked />
+              Male
+            </label>
+
+            <label>
+              <input type="radio" name="gender" value="Female" />
+              Female
+            </label>
+          </div>
+        </div>
+
+        <!-- Age -->
+        <div class="input-group">
+          <label>Age</label>
+          <input type="number" id="age" min="15" max="60" required />
+        </div>
+
+        <!-- Course -->
+        <div class="input-group">
+          <label>Course</label>
+
+          <select id="course">
+            <option>BTech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>BBA</option>
+            <option>MBA</option>
+            <option>BSc</option>
+            <option>MTech</option>
+          </select>
+        </div>
+
+        <!-- Year -->
+        <div class="input-group">
+          <label>Year of Study</label>
+
+          <select id="year">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+        </div>
+
+        <!-- CGPA -->
+        <div class="input-group">
+          <label>CGPA</label>
+
+          <select id="cgpa">
+            <option>0 - 1.99</option>
+            <option>2.00 - 2.49</option>
+            <option>2.50 - 2.99</option>
+            <option>3.00 - 3.49</option>
+            <option>3.50 - 4.00</option>
+          </select>
+        </div>
+
+        <!-- Marital -->
+        <div class="input-group">
+          <label>Marital Status</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="marital" value="Yes" />
+              Married
+            </label>
+
+            <label>
+              <input type="radio" name="marital" value="No" checked />
+              Single
+            </label>
+          </div>
+        </div>
+
+        <!-- Anxiety -->
+        <div class="input-group">
+          <label>Do you have Anxiety?</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="anxiety" value="Yes" />
+              Yes
+            </label>
+
+            <label>
+              <input type="radio" name="anxiety" value="No" checked />
+              No
+            </label>
+          </div>
+        </div>
+
+        <!-- Panic -->
+        <div class="input-group">
+          <label>Do you have Panic Attack?</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="panic" value="Yes" />
+              Yes
+            </label>
+
+            <label>
+              <input type="radio" name="panic" value="No" checked />
+              No
+            </label>
+          </div>
+        </div>
+
+        <!-- Treatment -->
+        <div class="input-group">
+          <label>Specialist Treatment?</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="treatment" value="Yes" />
+              Yes
+            </label>
+
+            <label>
+              <input type="radio" name="treatment" value="No" checked />
+              No
+            </label>
+          </div>
+        </div>
+
+        <button type="submit">Predict Mental Health</button>
+      </form>
+
+      <div class="result" id="result">AI Prediction will appear here...</div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
